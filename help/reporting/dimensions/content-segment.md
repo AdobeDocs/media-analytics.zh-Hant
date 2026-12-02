@@ -17,10 +17,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: beb51916dece77213e1b7346573c4377d62d2b2c
+source-git-commit: bad0ecbec0828ba29bd2dc151644c08aab9d2a01
 workflow-type: tm+mt
-source-wordcount: '202'
-ht-degree: 6%
+source-wordcount: '199'
+ht-degree: 7%
 ---
 
 # 內容區段
@@ -34,7 +34,7 @@ ht-degree: 6%
 | 報告系統 | 來源 |
 | --- | --- |
 | Adobe Analytics | 啟用[[!UICONTROL 媒體核心]](/help/reporting/setup/analytics-reporting.md)時，自動從內容資料`a.media.segment`收集。 |
-| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/xdm/data-types/session-details-reporting) |
+| Customer Journey Analytics | [`xdm.mediaReporting.sessionDetails.segment`](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/data-types/session-details-reporting) |
 | 資料饋送 | `videosegment`, `post_videosegment` |
 | Audience Manager | `c_contextdata.a.media.segment` |
 
@@ -44,4 +44,4 @@ ht-degree: 6%
 
 ## 維度項目
 
-每個專案都是字串範圍，涵蓋工作階段期間所看到的播放點值（例如，`[0-5]`、`[5-10]`、`[10-15]`）。 詳細程度會固定在5分鐘。
+每個專案都是一個字串範圍，其範圍為在播放工作階段期間看到的最小和最大播放點值。
